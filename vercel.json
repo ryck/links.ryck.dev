@@ -1,0 +1,109 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "github.ryck.dev"
+        }
+      ],
+      "destination": "https://github.com/ryck",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "linkedin.ryck.dev"
+        }
+      ],
+      "destination": "https://www.linkedin.com/in/ryck/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "x.ryck.dev"
+        }
+      ],
+      "destination": "https://x.com/ryck",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "twitter.ryck.dev"
+        }
+      ],
+      "destination": "https://x.com/ryck",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "bsky.ryck.dev"
+        }
+      ],
+      "destination": "https://bsky.app/profile/ryck.dev",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "instagram.ryck.dev"
+        }
+      ],
+      "destination": "https://www.instagram.com/ryck",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "as.ryck.dev"
+        }
+      ],
+      "destination": "https://www.last.fm/user/Ryck",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "lastfm.ryck.dev"
+        }
+      ],
+      "destination": "https://www.last.fm/user/Ryck",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "cv.ryck.dev"
+        }
+      ],
+      "destination": "https://ryck.dev/ricardo-gonzalez-cv.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://ryck.dev/",
+      "permanent": false
+    }
+  ]
+}
